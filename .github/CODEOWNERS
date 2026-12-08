@@ -1,3 +1,4 @@
 * @docker/desktop-delivery
 
 /Casks @docker/sbx-release-approvers @docker/desktop-delivery
+/Casks/docker-offload.rb @docker/offload-release-approvers
