@@ -1,6 +1,6 @@
 cask "sbx@nightly" do
-  version "nightly-202612040312-829eaf8"
-  sha256 "298bc4928e21dd091fcf470aa05fcc26304e56e3f0e5e0996d429003dd361785"
+  version "nightly-202612080312-382deb7"
+  sha256 "508a13e8260aa1dc25789940b615061fa3e3a9a6b41c1b59794560de5eb1a1b1"
 
   url "https://github.com/docker/sbx-releases/releases/download/#{version}/DockerSandboxes-darwin.dmg"
   name "Docker Sandboxes"
