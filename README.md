@@ -10,5 +10,5 @@ brew tap docker/tap
 
 | Cask | Description        |
 | ---- | ------------------ |
-| `docker-offload` | Docker Offload CLI plugin |
+| `offload` | Docker Offload CLI plugin |
 | `sbx` | Docker Sandboxes |

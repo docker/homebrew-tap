@@ -1,4 +1,4 @@
-cask "docker-offload" do
+cask "offload" do
   arch arm: "aarch64", intel: "x86_64"
 
   version "0.8.0"
@@ -23,7 +23,7 @@ cask "docker-offload" do
         run "/bin/sh",
             args:           ["-c", <<~'SH', "docker-offload-preflight", "{{staged_path}}/.user-home", "{{version}}"],
               plugin="$(readlink "$1")/.docker/cli-plugins/docker-offload"
-              case "$(readlink "$plugin")" in */Caskroom/docker-offload/*) exit 0 ;; esac
+              case "$(readlink "$plugin")" in */Caskroom/offload/*) exit 0 ;; esac
               # True if dotted version $1 is greater than $2.
               newer() {
                 set -- "$1." "$2."
@@ -39,7 +39,7 @@ cask "docker-offload" do
                 sed -n 's/.*"Version": *"v\{0,1\}\([0-9][0-9.]*\).*/\1/p')
               if [ -n "$old" ] && newer "$old" "$2"; then
                 echo "Error: $plugin is version $old, which is newer than $2." >&2
-                echo "Remove it, then install docker-offload again." >&2
+                echo "Remove it, then install offload again." >&2
                 exit 1
               fi
               echo "Warning: replacing $plugin${old:+, version $old}." >&2
