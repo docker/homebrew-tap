@@ -1,9 +1,9 @@
 cask "offload" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.8.0"
-  sha256 arm:   "e22ef4c27cac4cce1640459db69243484b6adcd9139866e33c9bd3f877c3b131",
-         intel: "05bf416893e3b0af86bf3d87d422395f3e9f64f1f0308f41f0f3be4ac64e0bd4"
+  version "0.8.10"
+  sha256 arm:   "52b884a23e1d3f1f55fb62237638b51cc87a411340b5b0fe08ad6444bc634768",
+         intel: "07f82079bb553a02e159ce9ffe4ee4db5660019847b2b6b2655e2d7489fc8b46"
 
   url "https://download.docker.com/mac/static/stable/#{arch}/offload/docker-offload-plugin_#{version}.tgz"
   name "Docker Offload"
