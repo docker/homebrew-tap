@@ -1,6 +1,6 @@
 cask "sbx@rc" do
-  version "0.56.0"
-  sha256 "8e703dfd8fb8cf70d05b5c2e20f30d882c6dd292d9d36c3e2f680166378f0a1e"
+  version "0.57.0"
+  sha256 "3c90829a9eae2c0921c4cc63ff88f7a661ec1e24bf969ad4e06d01488bec6c93"
 
   url "https://github.com/docker/sbx-releases/releases/download/v#{version}/DockerSandboxes-darwin.dmg"
   name "Docker Sandboxes"
