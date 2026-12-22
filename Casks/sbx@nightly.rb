@@ -7,7 +7,10 @@ cask "sbx@nightly" do
   desc "Build, run, and govern agents across the software development lifecycle"
   homepage "https://github.com/docker/sbx-releases"
 
-  conflicts_with cask: ["docker/tap/sbx", "docker/tap/sbx@rc"]
+  conflicts_with cask: [
+    "docker/tap/sbx",
+    "docker/tap/sbx@rc",
+  ]
   depends_on arch:  :arm64,
              macos: :sonoma
 
